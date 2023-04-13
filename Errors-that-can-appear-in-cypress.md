@@ -1,4 +1,4 @@
-1. ## No tests found
+## 1. No tests found
 Cuando queremos correr una prueba y tenemos definido una variable constante `const { describe } = require('mocha');` se despliega el siguiente error. 
 
 ![image](https://user-images.githubusercontent.com/37601589/231650248-a35835eb-96a0-4be2-8ea5-105cfec07eed.png)
